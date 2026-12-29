@@ -1,0 +1,6 @@
+{
+  "name": "Fintrack",
+  "description": "Personal finance management foundation built with Next.js, Firebase Authentication, and Cloud Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
